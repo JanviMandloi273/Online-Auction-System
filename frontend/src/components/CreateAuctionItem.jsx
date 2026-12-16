@@ -294,19 +294,19 @@ const CreateAuctionItem = () => {
         <div className="min-h-screen bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 py-12 px-4 sm:px-6 lg:px-8 text-gray-700">
             <div className="max-w-3xl mx-auto">
 
-                <div className="text-center mb-8">
-                    <div className="inline-block bg-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-bold mb-4">
+                <header className="text-center mb-8 px-2">
+                    <div className="inline-flex items-center bg-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-bold mb-4">
                         ✨ Smart AI Powered Auctions
                     </div>
 
-                    <h1 className="text-4xl sm:text-5xl font-extrabold bg-gradient-to-r from-purple-600 via-pink-500 to-indigo-600 bg-clip-text text-transparent">
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl leading-tight font-extrabold bg-gradient-to-r from-purple-600 via-pink-500 to-indigo-600 bg-clip-text text-transparent">
                         Create Your Auction
                     </h1>
 
-                    <p className="text-gray-500 mt-3 text-lg">
+                    <p className="text-gray-500 mt-3 text-base sm:text-lg">
                         List your electronics and let AI help you find the right price.
                     </p>
-                </div>
+                </header>
 
                 <div className="bg-white shadow-2xl shadow-purple-200/50 rounded-3xl overflow-hidden border border-purple-100">
 

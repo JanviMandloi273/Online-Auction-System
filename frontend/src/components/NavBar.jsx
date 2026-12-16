@@ -7,20 +7,16 @@ const NavBar = () => {
     const { isLoggedIn, isAuthLoading } = useAuth();
     const [isOpen, setIsOpen] = useState(false);
 
-    console.log("Navbar Auth Status:", {
-        isLoggedIn,
-        isAuthLoading,
-    });
-
     return (
-        <nav className="bg-gray-900 bg-opacity-80 backdrop-blur-md p-4 shadow-lg">
-            <div className="container mx-auto flex items-center justify-between">
+        <nav className="sticky top-0 z-50 bg-gray-900/95 backdrop-blur-md shadow-lg">
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
                 <Link
-                    className="text-xl font-bold text-yellow-500"
+                    className="text-xl font-extrabold text-yellow-500"
                     to="/"
                     onClick={() => setIsOpen(false)}
                 >
-                    BidBud
+                    <span className="text-yellow-500">Bid</span>
+                    <span className="text-purple-400">Bud</span>
                 </Link>
 
                 <button
@@ -47,7 +43,7 @@ const NavBar = () => {
                 <div
                     className={`${
                         isOpen ? "block" : "hidden"
-                    } absolute top-16 left-0 w-full bg-gray-900 p-4 lg:p-0 lg:static lg:block lg:w-auto lg:bg-transparent`}
+                    } absolute top-full left-0 z-50 w-full border-t border-gray-800 bg-gray-900 px-4 py-4 shadow-xl lg:static lg:w-auto lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none lg:block`}
                 >
                     <ul className="flex flex-col lg:flex-row lg:items-center lg:space-x-6 space-y-4 lg:space-y-0">
                         <li>
